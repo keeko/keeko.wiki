@@ -1,0 +1,3 @@
+Create some components first
+- propel-l10n-behavior
+- propel-settings-behavior
