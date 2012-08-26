@@ -1,3 +1,3 @@
 Welcome to the keeko wiki!
 
-* [Todo](ToDo)
+* [Todo](wiki/ToDo)
