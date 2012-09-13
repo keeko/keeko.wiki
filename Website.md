@@ -11,7 +11,7 @@ Projects can be modules or apps, later designs, too.
 - Creates a new repository. If there is just one login, create it over at this service (Github or bitbucket). If both accounts are connected present a dialog to select the desired service
 - Has an issue listing and code repository
 - Issues are hosted on the respective services, github or bitbucket
-- Admin features for creating new versions. Maybe some generators, too? See [Keeko Tools](wiki/Keeko Tools)
+- Admin features for creating new versions. Maybe some generators, too? See [Keeko Tools](wiki/Keeko-Tools)
 
 - These projects are searchable from within keeko installations, see [Modules](wiki/Modules)
 
