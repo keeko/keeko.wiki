@@ -1,3 +1,5 @@
+About modules in keeko.
+
 # Identification
 
 Modules should be identified via a unique name. How could this name be constructed to avoid name conclusions. The popular becoming vendor/name scheme? How to assure a unique vendor name, that serves as namespace for a vendor? A central service just for that, e.g. Keeko website? On module installation the vendor is checked its validity, so people cannot install modules into other namespaces? This sounds like to much overheard for developers... Other ideas?
