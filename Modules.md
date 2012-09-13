@@ -1,0 +1,23 @@
+# Discovery, Installation, Updates from inside a Keeko installation
+
+This is what it needs to discover, install and update public modules.
+
+## Discovery
+
+* A central place (like packagist) to discover modules by searching on several criteria. Can be a central place on the keeko website and inside a keeko installation, maybe connect them
+* Multiple of that places should be made available. Like the pear channels or the apt sources. From inside a keeko installation these places can be entered and queried from one interface
+
+## Installation
+
+* Right after a search (see above) an install button indicates an installation. This button will be greyed out if certain requirements are not matched, list them (common way).
+* If authors don't want to commit their modules to such places, they can offer them in two ways:
+  1. Offer them as a repository, primarily git will be supported, each tag represents a version. Keeko administrators can install that module by entering the public repository url
+  2. Offer modules as archives (zip or tar). Keeko administrators can install them by uploading an archive file or entering an url to an archive file.
+
+
+## Updates
+
+* Whenever an admin logs into the keeko admin, these places are queried for new versions and the admin are shown updates for all affected modules that can be intalled with just one click.
+
+# Private Modules
+Private Modules can occur, e.g. when a company wants to sell customized modules. The access to these private modules occurs in some restricted way. At best this integrates with the ideas outlined above. So people who bought a module from somewhere still benefit from the keeko update process. As long as they have a license to these version, should be handled in the restriction to modules.
