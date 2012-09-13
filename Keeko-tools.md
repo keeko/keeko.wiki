@@ -23,3 +23,8 @@ $> keeko module gen <template> <entity>
 ## Keeko Eclipse Tools
 
 Implement the Keeko utilities as a PDT Extension with GUIs to support this effort and make it look like the PDE Tools.
+
+### Resources
+
+* [PDT-EG Google Group](https://groups.google.com/forum/?fromgroups=#!forum/pdt-extensions-platform)
+* [PDT-EG @ github](https://github.com/pdt-eg)
