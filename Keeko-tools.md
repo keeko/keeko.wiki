@@ -8,7 +8,7 @@ Tools to help with development:
 
 ### Possible usage
 
-Init a module structure and a manifest file
+Init a module structure (fork the stub module from github/keeko/stub-module) and create the manifest file
 ```
 $> mkdir my-keeko-module
 $> cd my-keeko-module/
