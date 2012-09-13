@@ -31,9 +31,6 @@ This is what it needs to discover, install and update public modules.
 
 * Whenever an admin logs into the keeko admin, these places are queried for new versions and the admin are shown updates for all affected modules that can be intalled with just one click.
 
-## Private Modules
-Private Modules can occur, e.g. when a company wants to sell customized modules. The access to these private modules occurs in some restricted way. At best this integrates with the ideas outlined above. So people who bought a module from somewhere still benefit from the keeko update process. As long as they have a license to these version, should be handled in the restriction to modules. Publishing private modules on composer? Doesn't work.
-
 ## Development
 
 Modules are loaded by the keeko core and thus live on the keeko core. For developing a module this means it needs references to the keeko core and probably to other modules it depends on. This can be easily handled by eclipse. Check out projects into eclipse and make your module project depend on these. Does not work for everybody:
@@ -41,3 +38,6 @@ Modules are loaded by the keeko core and thus live on the keeko core. For develo
 - What about CI and Tests, e.g. testing your module on travis-ci?
 
 Keeko core can be included via composer. So it's available for tests. What about dependent modules? They must be available as composer projects as well? 
+
+## Private Modules
+Private Modules can occur, e.g. when a company wants to sell customized modules. The access to these private modules occurs in some restricted way. At best this integrates with the ideas outlined above. So people who bought a module from somewhere still benefit from the keeko update process. As long as they have a license to these version, should be handled in the restriction to modules. Publishing private modules on composer? Doesn't work.
