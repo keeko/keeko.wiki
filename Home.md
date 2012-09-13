@@ -1,4 +1,5 @@
 Welcome to the keeko wiki!
 
-* [Todo](wiki/ToDo)
+* [Website](wiki/Website)
 * [Modules](wiki/Modules)
+* [Todo](wiki/ToDo)
