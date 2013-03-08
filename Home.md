@@ -4,3 +4,4 @@ Welcome to the keeko wiki!
 * [Modules](wiki/Modules)
 * [Keeko Tools](wiki/Keeko-Tools)
 * [Todo](wiki/ToDo)
+* [Semantic Web](wiki/Semantic-Web)
