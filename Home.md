@@ -1,12 +1,10 @@
 Welcome to the keeko wiki!
 
-## API
-
-* [Authentication](wiki/Authentication)
-
-## Not-API
-* [Website](wiki/Website)
-* [Modules](wiki/Modules)
-* [Keeko Tools](wiki/Keeko-Tools)
-* [Todo](wiki/ToDo)
-* [Semantic Web](wiki/Semantic-Web)
+* [Packages](Packages)
+* [Composer Specifications](Composer-Specifications)
+* [Authentication](Authentication) (API related)
+* [Website](Website)
+* [Modules](Modules)
+* [Keeko Tools](Keeko-Tools)
+* [Todo](ToDo)
+* [Semantic Web](Semantic-Web)
