@@ -98,10 +98,12 @@ Each action is represented as object. The key for that object also is the action
 Example:
 
 ```json
-"users" : {
-	"title" : "List Users",
-	"description" : "Lists all users",
-	"api" : true
+{
+	"users" : {
+		"title" : "List Users",
+		"description" : "Lists all users",
+		"api" : true
+	}
 }
 ```
 
