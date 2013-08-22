@@ -1,4 +1,4 @@
-Extended Composer Specifications for the `extra` part. Everthing here is contained under the `extra.keeko` node.
+Extended Composer Specifications for the `extra` part. Everthing here is contained under the `extra.keeko` node. For each package: the name is also their namespace.
 
 ## keeko-app
 
@@ -59,3 +59,57 @@ Example:
 	}
 }
 ```
+
+## keeko-module
+
+root node: `extra.keeko.module`
+
+- `title` - The module's title
+- `class` - The fully qualified name to the module's class. A Common Practice is to use the last part of the package name and add Module. E.g. packageName: `keeko/user' => class: `\keeko\user\UserModule`
+- `defaultAction` - The module's default action
+- `actions` - A collection of all contained actions (see below for further details)
+
+Example:
+
+```json
+{
+	"extra" : {
+		"keeko" : {
+			"module" : {
+				"title" : "Keeko User Module",
+				"defaultAction" : "users",
+				"class" : "\\keeko\\user\\UserModule",
+				"actions" : {}
+			}
+		}
+	}
+}
+```
+
+### Actions
+
+Each action is represented as object. The key for that object also is the action's unique name.
+
+- `key` - The action's unique name
+- `title` - The action's title
+- `description` - An explanation what that action does
+- `api` - (boolean) whether or not, this action can be consumed via the api
+
+Example:
+
+```json
+"users" : {
+	"title" : "List Users",
+	"description" : "Lists all users",
+	"api" : true
+}
+```
+
+Keeko searches for controllers and 'models' for each action at the following paths:
+
+- `%packageName%\actions\%action%Action` - The bare action, returns only the model data
+- `%packageName%\controller\%appType%\%action%Controller` - The controller for each action, according to the type of the loaded app
+
+Notes:
+- `%action%` will be transformed into StudlyCase
+- `%appType%` is a lowercase name, e.g. `website`, `webapp`
