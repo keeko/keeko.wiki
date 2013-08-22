@@ -107,9 +107,9 @@ Example:
 
 Keeko searches for controllers and 'models' for each action at the following paths:
 
-- `%packageName%\actions\%action%Action` - The bare action, returns only the model data
-- `%packageName%\controller\%appType%\%action%Controller` - The controller for each action, according to the type of the loaded app
+- `%packageName%\actions\%action%Action` - The bare action, returns only the model data e.g. `keeko\user\actions\UsersAction`
+- `%packageName%\controller\%appType%\%action%Controller` - The controller for each action, according to the type of the loaded app e.g. `keeko\user\controller\website\UsersController`
 
 Notes:
-- `%action%` will be transformed into StudlyCase
+- `%action%` the action key will be transformed into StudlyCase
 - `%appType%` is a lowercase name, e.g. `website`, `webapp`
