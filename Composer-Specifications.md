@@ -65,7 +65,7 @@ Example:
 root node: `extra.keeko.module`
 
 - `title` - The module's title
-- `class` - The fully qualified name to the module's class. A Common Practice is to use the last part of the package name and add Module. E.g. packageName: `keeko/user' => class: `\keeko\user\UserModule`
+- `class` - The fully qualified name to the module's class. A Common Practice is to use the last part of the package name in StudlyCase and add Module. E.g. packageName: `keeko/user` => class: `\keeko\user\UserModule`
 - `defaultAction` - The module's default action
 - `actions` - A collection of all contained actions (see below for further details)
 
@@ -107,8 +107,10 @@ Example:
 
 Keeko searches for controllers and 'models' for each action at the following paths:
 
-- `%packageName%\actions\%action%Action` - The bare action, returns only the model data e.g. `keeko\user\actions\UsersAction`
-- `%packageName%\controller\%appType%\%action%Controller` - The controller for each action, according to the type of the loaded app e.g. `keeko\user\controller\website\UsersController`
+- Action: `%packageName%\actions\%action%Action`  
+The bare action, returns only the model data e.g. `keeko\user\actions\UsersAction`
+- Controller: `%packageName%\controller\%appType%\%action%Controller`  
+The controller for each action, according to the type of the loaded app e.g. `keeko\user\controller\website\UsersController`
 
 Notes:
 - `%action%` the action key will be transformed into StudlyCase
