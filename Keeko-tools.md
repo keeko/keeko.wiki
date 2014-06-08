@@ -6,19 +6,7 @@ Tools to help with development:
   * Connect to database to give permissions for current developer?
 * Build and Deploy functionality?
 
-### Possible usage
-
-Init a module structure (fork the stub module from github/keeko/stub-module) and create the manifest file
-```
-$> mkdir my-keeko-module
-$> cd my-keeko-module/
-$> keeko module init
-```
-
-Code generation (reads manifest file)
-```
-$> keeko module gen <template> <entity>
-```
+See [keeko/tools](https://github.com/keeko/tools).
 
 ## Keeko Eclipse Tools
 
