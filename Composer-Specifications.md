@@ -5,8 +5,7 @@ Extended Composer Specifications for the `extra` part. Everthing here is contain
 root node: `extra.keeko.app`
 
 - `title` - The title for the application
-- `router` - The name for the router to use, currently only 'module-action-router'
-- `design` - The design to use, add it to dependencies as well
+- `class` - The app's class (must extend `keeko\core\application\AbstractApplication`)
 
 Example:
 
@@ -16,8 +15,7 @@ Example:
 		"keeko" : {
 			"app" : {
 				"title" : "Website",
-				"router" : "module-action-router",
-				"design" : "keeko/bootstrap-design"
+				"class" : "\\keeko\\application\\website\\WebsiteApp"
 			}
 		}
 	}
@@ -65,9 +63,10 @@ Example:
 root node: `extra.keeko.module`
 
 - `title` - The module's title
-- `class` - The fully qualified name to the module's class. A Common Practice is to use the last part of the package name in StudlyCase and add Module. E.g. packageName: `keeko/user` => class: `\keeko\user\UserModule`
+- `class` - The fully qualified name to the module's class. A Common Practice is to use the last part of the package name in StudlyCase and add Module. E.g. packageName: `keeko/user` => class: `\keeko\user\UserModule`  (must extend `keeko\core\module\AbstractModule`)
 - `defaultAction` - The module's default action
 - `actions` - A collection of all contained actions (see below for further details)
+- `api` - A [swagger specification](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md)
 
 Example:
 
@@ -76,10 +75,12 @@ Example:
 	"extra" : {
 		"keeko" : {
 			"module" : {
-				"title" : "Keeko User Module",
-				"defaultAction" : "users",
+				"title" : "Users",
+				"default-action" : "users",
 				"class" : "\\keeko\\user\\UserModule",
-				"actions" : {}
+				"slug": "users",
+				"actions" : {},
+				"api": {}
 			}
 		}
 	}
@@ -92,17 +93,19 @@ Each action is represented as object. The key for that object also is the action
 
 - `key` - The action's unique name
 - `title` - The action's title
-- `description` - An explanation what that action does
-- `api` - (boolean) whether or not, this action can be consumed via the api
+- `class` - The action's class (must extend `keeko\core\action\AbstractAction`)
+- `response` - An object, mapping each response to a specific class  (must extend `keeko\core\action\AbstractResponse`)
 
 Example:
 
 ```json
 {
-	"users" : {
-		"title" : "List Users",
-		"description" : "Lists all users",
-		"api" : true
+	"user-list" : {
+		"title" : "List all users",
+		"class": "\\keeko\\user\\action\\UserListAction",
+		"response": {
+			"<type>": "\\keeko\\user\\action\\UserList<Type>Response"
+		}
 	}
 }
 ```
