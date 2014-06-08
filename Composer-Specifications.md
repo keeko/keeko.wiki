@@ -64,7 +64,8 @@ root node: `extra.keeko.module`
 
 - `title` - The module's title
 - `class` - The fully qualified name to the module's class. A Common Practice is to use the last part of the package name in StudlyCase and add Module. E.g. packageName: `keeko/user` => class: `\keeko\user\UserModule`  (must extend `keeko\core\module\AbstractModule`)
-- `defaultAction` - The module's default action
+- `default-action` - The module's default action
+- `slug` - A unique slug for the module that is used in urls
 - `actions` - A collection of all contained actions (see below for further details)
 - `api` - A [swagger specification](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md)
 
