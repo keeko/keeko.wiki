@@ -1,0 +1,1 @@
+- Json API: http://jsonapi.org
