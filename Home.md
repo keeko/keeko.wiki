@@ -7,6 +7,7 @@ Welcome to the keeko wiki!
 * [Modules](wiki/Modules)
 * [Keeko Tools](wiki/Keeko-Tools)
 * [Installation](wiki/Installation)
+* [Supported Standards](wiki/Standards)
 
 ## References and ideas
 * [Todo](wiki/ToDo)
