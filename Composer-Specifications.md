@@ -67,6 +67,7 @@ root node: `extra.keeko.module`
 - `default-action` - The module's default action
 - `slug` - A unique slug for the module that is used in urls
 - `actions` - A collection of all contained actions (see below for further details)
+- `codegen` - Information for the code generator (see below)
 - `api` - A [swagger specification](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md)
 
 Example:
@@ -81,6 +82,7 @@ Example:
 				"class" : "\\keeko\\user\\UserModule",
 				"slug": "users",
 				"actions" : {},
+				"codegen": {},
 				"api": {}
 			}
 		}
@@ -95,6 +97,7 @@ Each action is represented as object. The key for that object also is the action
 - `key` - The action's unique name
 - `title` - The action's title
 - `class` - The action's class (must extend `keeko\core\action\AbstractAction`)
+- `acl` - An array containing (`guest`, `user` or `admin`) to set default acls
 - `response` - An object, mapping each response to a specific class  (must extend `keeko\core\action\AbstractResponse`)
 
 Example:
@@ -104,8 +107,35 @@ Example:
 	"user-list" : {
 		"title" : "List all users",
 		"class": "\\keeko\\user\\action\\UserListAction",
+		"acl": [],
 		"response": {
 			"<type>": "\\keeko\\user\\action\\UserList<Type>Response"
+		}
+	}
+}
+```
+
+### Codegen
+
+Filter or conversions for the code generator.
+
+- `key` - the model for which these information are used
+- `write` - for write operations
+- `read` - for read operations
+- `filter` - an array of fields which are muted from the (api) output
+- `conversion` - a key-value map for conversion during write operations. They field with the given key is turned into the return of the given code for the value => `$password = function($v) {return password_hash($v, PASSWORD_BCRYPT)}` (`$v` is the original password) 
+
+```json
+{
+	"user": {
+		"read": {
+			"filter": ["passwordRecoverCode", "passwordRecoverTime"]
+		},
+		"write": {
+			"filter": ["passwordRecoverCode", "passwordRecoverTime"],
+			"conversion": {
+				"password" : "password_hash($v, PASSWORD_BCRYPT)"
+			}
 		}
 	}
 }
