@@ -1,15 +1,19 @@
 Welcome to the keeko wiki!
 
-## Development
-* [Packages](wiki/Packages)
-* [Composer Specifications](wiki/Composer-Specifications)
-* [Authentication](wiki/Authentication) (API related)
-* [Modules](wiki/Modules)
-* [Keeko Tools](wiki/Keeko-Tools)
-* [Installation](wiki/Installation)
-* [Supported Standards](wiki/Standards)
+## References
+- [[Composer-Specifications]]
+- [[Packages]]
 
-## References and ideas
-* [Todo](wiki/ToDo)
-* [Semantic Web](wiki/Semantic-Web)
-* [Website](wiki/Website)
+## Development
+- [[Todo]]
+- [[Installation]]
+- [[Tools]]
+- [[Supported Standards]]
+  - [[ActivityStreams]]
+
+## Ideas
+- [[Suggested Standards]]
+  - [[Semantic-Web]]
+  - [[Authentication]]
+- [[Modules]]
+- [[Keeko-Website]]
