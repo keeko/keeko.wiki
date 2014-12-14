@@ -19,9 +19,9 @@ $user->newActivity([
 
 ## Turning an object into an activity object
 
-1) must implement the `keeko\core\utils\ActivityObjectInterface` interface.
-2) Add method `toActivityObject()` as defined in the ActivityObjectInterface.
-3) Make sure, to read an existing ActivityObject, prior to create a new one (to avoid duplication).
+1. must implement the `keeko\core\utils\ActivityObjectInterface` interface.
+2. Add method `toActivityObject()` as defined in the ActivityObjectInterface.
+3. Make sure, to read an existing ActivityObject, prior to create a new one (to avoid duplication).
 
 Implementation may look like this (Example is gossi\trixionary\model\Skill):
 
