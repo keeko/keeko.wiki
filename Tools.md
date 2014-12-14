@@ -1,16 +1,13 @@
 Tools to help with development:
 
-## Keeko Utilities
-* Command Line Tools written in ... PHP?
-* Tools with code generators for modules
-  * Connect to database to give permissions for current developer?
-* Build and Deploy functionality?
+## Cli Tools
+* Tools with code generators
 
 See [keeko/tools](https://github.com/keeko/tools).
 
-## Keeko Eclipse Tools
+## Eclipse Tools
 
-Implement the Keeko utilities as a PDT Extension with GUIs to support this effort and make it look like the PDE Tools.
+Implement the Keeko utilities as a PDT Extension on top of the composer plugin. Extend the composer editor with pages for keeko related packages. Also implement shortcuts for running cli tasks from within the editor.
 
 ### Resources
 
