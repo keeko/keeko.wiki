@@ -5,7 +5,7 @@ Tools to help with development:
 
 See [keeko/tools](https://github.com/keeko/tools).
 
-## Eclipse Tools
+## Eclipse Tools (planned)
 
 Implement the Keeko utilities as a PDT Extension on top of the composer plugin. Extend the composer editor with pages for keeko related packages. Also implement shortcuts for running cli tasks from within the editor.
 
