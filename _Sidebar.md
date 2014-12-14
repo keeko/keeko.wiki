@@ -1,8 +1,21 @@
+## Navigation
+
 [[Home]]
+
+### References
+- [[Composer-Specifications]]
+- [[Packages]]
 
 ### Development
 - [[Todo]]
+- [[Installation]]
+- [[Tools]]
+- [[Supported Standards]]
+  - [[ActivityStreams]]
 
-**References**
-
-**Ideas**
+### Ideas
+- [[Suggested Standards]]
+  - [[Semantic-Web]]
+  - [[Authentication]]
+- [[Modules]]
+- [[Keeko-Website]]
