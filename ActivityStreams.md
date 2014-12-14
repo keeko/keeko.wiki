@@ -1,6 +1,7 @@
 ## References
 
 - ActivityStreams: http://activitystrea.ms
+- Verbs: http://activitystrea.ms/registry/verbs
 - [Activity Stream design pattern](http://ui-patterns.com/patterns/ActivityStream)
 
 ## Code
@@ -17,13 +18,15 @@ $user->newActivity([
 ]);
 ```
 
+Verbs may be one from the `ActivitiyObject::VERB_*` constants.
+
 ## Turning an object into an activity object
 
-1. must implement the `keeko\core\utils\ActivityObjectInterface` interface.
-2. Add method `toActivityObject()` as defined in the ActivityObjectInterface.
-3. Make sure, to read an existing ActivityObject, prior to create a new one (to avoid duplication).
+1. must implement the [`keeko\core\utils\ActivityObjectInterface`](https://github.com/keeko/core/blob/master/src/utils/FilterUtils.php) interface.
+2. Add method `toActivityObject()` as defined in the `ActivityObjectInterface`.
+3. Make sure, to read an existing [`ActivityObject`](https://github.com/keeko/core/blob/master/src/model/ActivityObject.php), prior to create a new one (to avoid duplication).
 
-Implementation may look like this (Example is gossi\trixionary\model\Skill):
+Implementation may look like this (Example is [gossi\trixionary\model\Skill](https://github.com/gossi/trixionary/blob/master/src/model/Skill.php)):
 
 ```php
 class Skill extends BaseSkill implements ActivityObjectInterface {
