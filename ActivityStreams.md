@@ -24,7 +24,6 @@ Verbs may be one from the `ActivitiyObject::VERB_*` constants.
 
 1. must implement the [`keeko\core\utils\ActivityObjectInterface`](https://github.com/keeko/core/blob/master/src/utils/FilterUtils.php) interface.
 2. Add method `toActivityObject()` as defined in the `ActivityObjectInterface`.
-3. Make sure, to read an existing [`ActivityObject`](https://github.com/keeko/core/blob/master/src/model/ActivityObject.php), prior to create a new one (to avoid duplication).
 
 Implementation may look like this (Example is [gossi\trixionary\model\Skill](https://github.com/gossi/trixionary/blob/master/src/model/Skill.php)):
 
