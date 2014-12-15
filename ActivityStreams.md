@@ -34,12 +34,6 @@ class Skill extends BaseSkill implements ActivityObjectInterface {
 	// ...
 
 	public function toActivityObject() {
-		$ao = $this->getActivityObject();
-		
-		if ($ao) {
-			return $ao;
-		}
-		
 		$obj = new ActivityObject();
 		$obj->setType(SkillTableMap::CLASS_DEFAULT);
 		$obj->setClassName(SkillTableMap::OM_CLASS);
@@ -47,16 +41,6 @@ class Skill extends BaseSkill implements ActivityObjectInterface {
 		$obj->setReferenceId($this->getId());
 		$obj->setVersion($this->getVersion());
 		return $obj;
-	}
-	
-	protected function getActivityObject() {
-		return ActivityObjectQuery::create()
-			->filterByClassName(SkillTableMap::OM_CLASS)
-			->filterByType(SkillTableMap::CLASS_DEFAULT)
-			->filterByDisplayName($this->getName())
-			->filterByReferenceId($this->getId())
-			->filterByVersion($this->getVersion())
-			->findOne();
 	}
 
 	// ...
