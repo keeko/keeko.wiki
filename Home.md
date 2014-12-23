@@ -19,3 +19,4 @@ Welcome to the keeko wiki!
   - [[Authentication]]
 - [[Modules]]
 - [[Keeko-Website]]
+- [[Asset Management]]
