@@ -1,12 +1,14 @@
 Welcome to the keeko wiki!
 
+## Running a Keeko Plattform
+- [[Installation]]
+
 ## References
 - [[Composer-Specifications]]
 - [[Packages]]
 
 ## Development
 - [[Todo]]
-- [[Installation]]
 - [[Tools]]
 - [[Supported Standards]]
   - [[ActivityStreams]]
