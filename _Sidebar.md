@@ -1,6 +1,7 @@
 ## Navigation
 
-[[Home]]
+- [[Home]]
+- [[Installation]]
 
 ### References
 - [[Composer-Specifications]]
@@ -8,7 +9,6 @@
 
 ### Development
 - [[Todo]]
-- [[Installation]]
 - [[Tools]]
 - [[Supported Standards]]
   - [[ActivityStreams]]
