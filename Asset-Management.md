@@ -1,0 +1,1 @@
+Look here: https://github.com/francoispluchino/composer-asset-plugin
