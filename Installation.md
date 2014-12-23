@@ -7,8 +7,6 @@ To install keeko, use composer to create the keeko plattform project:
 composer create-project 'keeko/keeko' <directory>
 ```
 
-Alternative: Check out your repository with your own plattform.
-
 ## Configuration
 
 Copy `config/database.yaml.dist` to `config/database.yaml`, edit the file and enter your database connection parameters.
