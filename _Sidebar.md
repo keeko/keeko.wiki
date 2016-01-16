@@ -7,7 +7,7 @@
 - [[Composer-Specifications]]
 - [[Packages]]
 - [[Asset Management]]
-- [[Statistical Data]]
+- [[Standardized Statistical Data]]
 
 ### Development
 - [[Todo]]
