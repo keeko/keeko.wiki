@@ -6,6 +6,8 @@
 ### References
 - [[Composer-Specifications]]
 - [[Packages]]
+- [[Asset Management]]
+- [[Statistical Data]]
 
 ### Development
 - [[Todo]]
