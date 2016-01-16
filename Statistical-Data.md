@@ -1,11 +1,9 @@
-Keeko comes with a lot of statistical data. That is:
+Keeko comes with a lot of standardized statistical data. That is:
 
-- Languages (+ Type and Scope)
-- Currencies
-- Territories
-- Countries and Subdivisions
-
-They contain a lot of specified data, such as ISO or UN standards.
+- [Languages](#languages)
+- [Currencies](#currencis)
+- [Territories](#territories)
+- [Countries and Subdivisions](#countries-and-subdivisions)
 
 ## Languages
 
