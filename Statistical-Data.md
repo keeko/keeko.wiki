@@ -1,9 +1,9 @@
 Keeko comes with a lot of statistical data. That is:
 
 - Languages (+ Type and Scope)
-- Countries and Subdivisions
 - Currencies
 - Territories
+- Countries and Subdivisions
 
 They contain a lot of specified data, such as ISO or UN standards.
 
@@ -35,10 +35,8 @@ References:
 
 ### Language Scope
 
-
-
-## Countries and Subdivisions
-
 ## Currencies
 
 ## Territories
+
+## Countries and Subdivisions
