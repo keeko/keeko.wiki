@@ -56,17 +56,28 @@ References:
 - [Composition of macro geographical (continental) regions, geographical sub-regions, and selected economic and other groupings ](http://unstats.un.org/unsd/methods/m49/m49regin.htm)
 
 ## Countries
-Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standards/country_codes.htm) which comes in three parts. ISO 3166-1 is used for (active) countries and is the main reference. Additionally countries come with the IOC country code (which is used for sport events), the IANA assigned Top-Level-Domain, the ITU-T country calling codes and the capital. Countries are also assigned their primary [Currency](#currencies) and [Territory](#territories). Some countries also have a bounding box, which can be used to locate the country on a map (e.g. Google Maps).
+Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standards/country_codes.htm) which comes in three parts. ISO 3166-1 is used for (active) countries and is the main reference. These information are available:
+
+- [ISO 3166-1 alpha-2](https://www.wikiwand.com/en/ISO_3166-1_alpha-2): two-letter country codes which are the most widely used of the three.
+- [ISO 3166-1 alpha-3](https://www.wikiwand.com/en/ISO_3166-1_alpha-3): three-letter country codes which allow a better visual association between the codes and the country names than the alpha-2 codes.
+- [ISO 3166-1 numeric](https://www.wikiwand.com/en/ISO_3166-1_numeric): three-digit country codes which are identical to those developed and maintained by the United Nations Statistics Division, with the advantage of script (writing system) independence, and hence useful for people or systems using non-Latin scripts.
+- [IOC Country code](https://www.wikiwand.com/en/List_of_IOC_country_codes): The country code by the International Olympic Committee as used at sport events
+- [IANA Top-Level-Domain](https://www.iana.org/domains/root/db): Mostly based on ISO 3166-1 alpha-2 with some exceptions (e.g. `.uk` instead of `.gb` for great britain)
+- ITU-T country calling code
+- Capital of the country
+- Formal Name (in english): e.g. *Federal Republic of Germany*
+- Formal Name (in local language): e.g. *Bundesrepublik Deutschland*
+- Short Name (in english): e.g. *Germany*
+- Short Name (in local language): e.g. *Deutschland*
+- Assigned [Territory](#territories)
+- Assigned [Currency](#currencies)
+- Some countries also have a bounding box, which can be used to locate the country on a map (e.g. Google Maps).
 
 References:
 - [Wikipedia ISO 3166](https://www.wikiwand.com/en/ISO_3166)
 - [Wikipedia ISO 3166-1](https://www.wikiwand.com/en/ISO_3166-1)
-- [Wikipedia ISO 3166-1 alpha-2](https://www.wikiwand.com/en/ISO_3166-1_alpha-2)
-- [Wikipedia ISO 3166-1 alpha-3](https://www.wikiwand.com/en/ISO_3166-1_alpha-3)
-- [Wikipedia ISO 3166-1 numberic](https://www.wikiwand.com/en/ISO_3166-1_numeric)
 - [ITU-T E.123](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=5341)
 - [ITU-T E.164](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=10688)
-- [Wikipedia IOC Country Codes](https://www.wikiwand.com/en/List_of_IOC_country_codes)
 
 ## Subdivisions
 
