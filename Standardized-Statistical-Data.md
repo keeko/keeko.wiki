@@ -3,7 +3,8 @@ Keeko comes with a lot of standardized statistical data. That is:
 - [Languages](#languages)
 - [Currencies](#currencis)
 - [Territories](#territories)
-- [Countries and Subdivisions](#countries-and-subdivisions)
+- [Countries](#countries)
+- [Subdivisions](#subdivisions)
 
 ## Languages
 
@@ -33,8 +34,40 @@ References:
 
 ### Language Scope
 
+### Language Script
+
+ISO 15924
+
 ## Currencies
+
+ISO-4217
 
 ## Territories
 
-## Countries and Subdivisions
+Territories are a composition of macro geographical (contintental) regions and their respective geographical sub-regions as standardized in the [UN M.49](http://unstats.un.org/unsd/methods/m49/m49.htm) by the United Nations Statistics Division.
+
+API:
+
+```php
+
+```
+
+References:
+- [Composition of macro geographical (continental) regions, geographical sub-regions, and selected economic and other groupings ](http://unstats.un.org/unsd/methods/m49/m49regin.htm)
+
+## Countries
+Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standards/country_codes.htm) which comes in three parts. ISO 3166-1 is used for (active) countries and is the main reference. Additionally countries come with the IOC country code (which is used for sport events), the IANA assigned Top-Level-Domain, the ITU-T country calling codes and the capital. Countries are also assigned their primary [Currency](#currencies) and [Territory](#territories). Some countries also have a bounding box, which can be used to locate the country on a map (e.g. Google Maps).
+
+References:
+- [Wikipedia ISO 3166](https://www.wikiwand.com/en/ISO_3166)
+- [Wikipedia ISO 3166-1](https://www.wikiwand.com/en/ISO_3166-1)
+- [Wikipedia ISO 3166-1 alpha-2](https://www.wikiwand.com/en/ISO_3166-1_alpha-2)
+- [Wikipedia ISO 3166-1 alpha-3](https://www.wikiwand.com/en/ISO_3166-1_alpha-3)
+- [Wikipedia ISO 3166-1 numberic](https://www.wikiwand.com/en/ISO_3166-1_numeric)
+- [ITU-T E.123](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=5341)
+- [ITU-T E.164](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=10688)
+- [Wikipedia IOC Country Codes](https://www.wikiwand.com/en/List_of_IOC_country_codes)
+
+## Subdivisions
+
+ISO-3166-2
