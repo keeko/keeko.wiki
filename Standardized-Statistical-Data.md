@@ -1,12 +1,28 @@
 Keeko comes with a lot of standardized statistical data. That is:
 
 - [Languages](#languages)
+  - [Language Types](#language-types)
+  - [Language Scopes](#language-scopes)
+  - [Language Scripts](#language-scripts)
+  - [Language Variants](#language-variants)
+  - [Language Families and Groups](#language-families-and-groups)
 - [Currencies](#currencis)
 - [Territories](#territories)
 - [Countries](#countries)
 - [Subdivisions](#subdivisions)
 
+## Notes
+
+Some notes that help you understand the following data:
+
+- Unless differently stated, names are in english. Examples for different names: *formal_local_name*  or *short_local_name*
+- Most Model strongly relate to a specified standard (most of the time an ISO standard). This standard is clearly documented below. Most columns relate to that standard (which means they aren't prefix with the related standard).
+
 ## Languages
+
+<table>
+<tr><th>Standard</th><td>ISO 639</td></tr>
+</table>
 
 Languages are standardized in [ISO 639](http://www.iso.org/iso/home/standards/language_codes.htm) which comes in 5 parts. These parts are stored with each language:
 
@@ -35,9 +51,57 @@ References:
 - [Wikipedia: ISO 639](https://www.wikiwand.com/en/ISO_639)
 - [ISO 639-3 Code Table](http://www-01.sil.org/iso639-3/codes.asp)
 
+Datasources:
+- [IANA language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+- [Geonames](http://download.geonames.org/export/dump/countryInfo.txt)
+- [Open Geocode](http://www.opengeocode.org/download.php)
+
 ### Language Scope
 
+<table>
+<tr><th>Standard</th><td>ISO 639-3</td></tr>
+</table>
+
+Every language correspondents to some range of variation in linguistic expression. The range of varieties that are denoted can have different scopes:
+
+- Individual language
+- Macrolanguages
+- Collections of languages
+- Dialects
+- Reserved for local use
+- Special situations
+
+References:
+- [SIL: Scope of denotation for language identifiers](http://www-01.sil.org/iso639-3/scope.asp)
+
+Datasources:
+- [IANA language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+
+### Language Type
+
+<table>
+<tr><th>Standard</th><td>ISO 639-3</td></tr>
+</table>
+
+Languages defined in ISO 639-3 are identified to be one of the following five types:
+
+- Living languages
+- Extinct languages
+- Ancient languages
+- Historic languages
+- Constructed languages
+
+References:
+- [SIL: Types of individual languages](http://www-01.sil.org/iso639-3/types.asp)
+
+Datasources:
+- [IANA language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+
 ### Language Script
+
+<table>
+<tr><th>Standard</th><td>ISO 15924</td></tr>
+</table>
 
 [ISO 15924](https://www.wikiwand.com/en/ISO_15924), Codes for the representation of names of scripts, defines codes for a number of writing systems (scripts). Scripts come with:
 
@@ -53,7 +117,19 @@ API:
 // class: keeko\core\model\LanguageScript
 ```
 
+### Language Variants
+
+<table>
+<tr><th>Standard</th><td>???</td></tr>
+</table>
+
+Languages can come in different variants. 
+
 ### Language Families and Groups
+
+<table>
+<tr><th>Standard</th><td>ISO 639-5</td></tr>
+</table>
 
 As standardized in [ISO 639-5](https://www.wikiwand.com/en/List_of_ISO_639-5_codes) contains language families and groups.
 
@@ -68,9 +144,17 @@ References:
 
 ## Currencies
 
+<table>
+<tr><th>Standard</th><td>ISO 4217</td></tr>
+</table>
+
 ISO-4217
 
 ## Territories
+
+<table>
+<tr><th>Standard</th><td>UN M.49</td></tr>
+</table>
 
 Territories are a composition of macro geographical (contintental) regions and their respective geographical sub-regions as standardized in the [UN M.49](http://unstats.un.org/unsd/methods/m49/m49.htm) by the United Nations Statistics Division.
 
@@ -84,6 +168,11 @@ References:
 - [Composition of macro geographical (continental) regions, geographical sub-regions, and selected economic and other groupings ](http://unstats.un.org/unsd/methods/m49/m49regin.htm)
 
 ## Countries
+
+<table>
+<tr><th>Standard</th><td>ISO 3166-1</td></tr>
+</table>
+
 Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standards/country_codes.htm) which comes in three parts. ISO 3166-1 is used for (active) countries and is the main reference. These information are available:
 
 - [ISO 3166-1 alpha-2](https://www.wikiwand.com/en/ISO_3166-1_alpha-2): two-letter country codes which are the most widely used of the three.
@@ -93,9 +182,9 @@ Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standard
 - [IANA Top-Level-Domain](https://www.iana.org/domains/root/db): Mostly based on ISO 3166-1 alpha-2 with some exceptions (e.g. `.uk` instead of `.gb` for great britain)
 - ITU-T country calling code
 - Capital of the country
-- Formal Name (in english): e.g. *Federal Republic of Germany*
+- Formal Name: e.g. *Federal Republic of Germany*
 - Formal Name (in local language): e.g. *Bundesrepublik Deutschland*
-- Short Name (in english): e.g. *Germany*
+- Short Name: e.g. *Germany*
 - Short Name (in local language): e.g. *Deutschland*
 - Assigned [Territory](#territories)
 - Assigned [Currency](#currencies)
@@ -107,6 +196,13 @@ References:
 - [ITU-T E.123](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=5341)
 - [ITU-T E.164](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=10688)
 
+Datasources:
+- [GeoNames](http://www.geonames.org/export/)
+
 ## Subdivisions
+
+<table>
+<tr><th>Standard</th><td>ISO 3166-2</td></tr>
+</table>
 
 ISO-3166-2
