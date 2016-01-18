@@ -17,7 +17,6 @@ Languages are standardized in [ISO 639](http://www.iso.org/iso/home/standards/la
 - Parent macrolanguage (if present)
 - Assigned type and scope (see below)
 - Default Script (if present, see below)
-- 
 
 and have a scope and type assigned.
 
