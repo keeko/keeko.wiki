@@ -22,6 +22,7 @@ Some notes that help you understand the following data:
 
 <table>
 <tr><th>Standard</th><td>ISO 639</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\Language</code></td></tr>
 </table>
 
 Languages are standardized in [ISO 639](http://www.iso.org/iso/home/standards/language_codes.htm) which comes in 5 parts. These parts are stored with each language:
@@ -60,6 +61,7 @@ Datasources:
 
 <table>
 <tr><th>Standard</th><td>ISO 639-3</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\LanguageScope</code></td></tr>
 </table>
 
 Every language correspondents to some range of variation in linguistic expression. The range of varieties that are denoted can have different scopes:
@@ -81,6 +83,7 @@ Datasources:
 
 <table>
 <tr><th>Standard</th><td>ISO 639-3</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\LanguageType</code></td></tr>
 </table>
 
 Languages defined in ISO 639-3 are identified to be one of the following five types:
@@ -101,6 +104,7 @@ Datasources:
 
 <table>
 <tr><th>Standard</th><td>ISO 15924</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\LanguageScript</code></td></tr>
 </table>
 
 [ISO 15924](https://www.wikiwand.com/en/ISO_15924), Codes for the representation of names of scripts, defines codes for a number of writing systems (scripts). Scripts come with:
@@ -111,16 +115,11 @@ Datasources:
 - Alias: An alias for some scripts
 - Direction: Either `ltor` or `rtol`
 
-API:
-
-```php
-// class: keeko\core\model\LanguageScript
-```
-
 ### Language Variants
 
 <table>
 <tr><th>Standard</th><td>???</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\LanguageVariant</code></td></tr>
 </table>
 
 Languages can come in different variants. 
@@ -129,15 +128,10 @@ Languages can come in different variants.
 
 <table>
 <tr><th>Standard</th><td>ISO 639-5</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\LanguageFamily</code></td></tr>
 </table>
 
 As standardized in [ISO 639-5](https://www.wikiwand.com/en/List_of_ISO_639-5_codes) contains language families and groups.
-
-API:
-
-```php
-//class: keeko\core\model\LanguageFamily
-```
 
 References:
 - [Official list of ISO 639-5 codes](http://www.loc.gov:8081/standards/iso639-5/id.php)
@@ -146,6 +140,7 @@ References:
 
 <table>
 <tr><th>Standard</th><td>ISO 4217</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\Currency</code></td></tr>
 </table>
 
 ISO-4217
@@ -154,6 +149,7 @@ ISO-4217
 
 <table>
 <tr><th>Standard</th><td>UN M.49</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\Territory</code></td></tr>
 </table>
 
 Territories are a composition of macro geographical (contintental) regions and their respective geographical sub-regions as standardized in the [UN M.49](http://unstats.un.org/unsd/methods/m49/m49.htm) by the United Nations Statistics Division.
@@ -171,6 +167,7 @@ References:
 
 <table>
 <tr><th>Standard</th><td>ISO 3166-1</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\Country</code></td></tr>
 </table>
 
 Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standards/country_codes.htm) which comes in three parts. ISO 3166-1 is used for (active) countries and is the main reference. These information are available:
@@ -203,6 +200,13 @@ Datasources:
 
 <table>
 <tr><th>Standard</th><td>ISO 3166-2</td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\Subdivision</code></td></tr>
 </table>
 
 ISO-3166-2
+
+### Subdivision Type
+
+<table>
+<tr><th>PHP Class</th><td><code>keeko\core\model\SubdivisionType</code></td></tr>
+</table>
