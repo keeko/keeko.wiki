@@ -32,7 +32,8 @@ Languages are standardized in [ISO 639](http://www.iso.org/iso/home/standards/la
 - ISO 639-2/B (Bibliographic): three-letter codes, mostly the same as 639-2/T, but with some codes derived from English names rather than native names of languages.
 - ISO 639-3: three-letter codes, the same as 639-2/T for languages, but with distinct codes for each variety of an ISO 639 macrolanguage.
 - Parent macrolanguage (if present)
-- Assigned type and scope (see below)
+- Prefix: A language subtag which is highly required to use along with the language for locales. If a prefix is given this mostly means the language is an extended language (extlang)
+- Assigned type, scope and family (see below)
 - Default Script (if present, see below)
 
 and have a scope and type assigned.
@@ -53,9 +54,8 @@ References:
 - [ISO 639-3 Code Table](http://www-01.sil.org/iso639-3/codes.asp)
 
 Datasources:
+- [SIL](http://www-01.sil.org/iso639-3/download.asp)
 - [IANA language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
-- [Geonames](http://download.geonames.org/export/dump/countryInfo.txt)
-- [Open Geocode](http://www.opengeocode.org/download.php)
 
 ### Language Scope
 
@@ -154,13 +154,7 @@ ISO-4217
 
 Territories are a composition of macro geographical (contintental) regions and their respective geographical sub-regions as standardized in the [UN M.49](http://unstats.un.org/unsd/methods/m49/m49.htm) by the United Nations Statistics Division.
 
-API:
-
-```php
-
-```
-
-References:
+References & Datasources:
 - [Composition of macro geographical (continental) regions, geographical sub-regions, and selected economic and other groupings ](http://unstats.un.org/unsd/methods/m49/m49regin.htm)
 
 ## Countries
@@ -183,6 +177,8 @@ Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standard
 - Formal Name (in local language): e.g. *Bundesrepublik Deutschland*
 - Short Name: e.g. *Germany*
 - Short Name (in local language): e.g. *Deutschland*
+- Postal Code Format
+- Postal Code Regex
 - Assigned [Territory](#territories)
 - Assigned [Currency](#currencies)
 - Some countries also have a bounding box, which can be used to locate the country on a map (e.g. Google Maps).
@@ -195,6 +191,7 @@ References:
 
 Datasources:
 - [GeoNames](http://www.geonames.org/export/)
+- [Open Geocode](http://www.opengeocode.org/download.php)
 
 ## Subdivisions
 
@@ -203,10 +200,12 @@ Datasources:
 <tr><th>PHP Class</th><td><code>keeko\core\model\Subdivision</code></td></tr>
 </table>
 
-ISO-3166-2
+In [ISO-3166-2](https://www.wikiwand.com/en/ISO_3166-2) subdivisions are standardized. They are a compound of the country alpha-2 letter code + the subdivison code with can be alphabetic, numeric or alphanumeric. Subdivions are assigned a subdivions type which is the administrative role for the respective country.
 
 ### Subdivision Type
 
 <table>
 <tr><th>PHP Class</th><td><code>keeko\core\model\SubdivisionType</code></td></tr>
 </table>
+
+A subdivision type is an administrative role for the respective country. Subdivions are assigned one subdivions type.
