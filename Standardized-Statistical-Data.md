@@ -109,8 +109,8 @@ Datasources:
 
 [ISO 15924](https://www.wikiwand.com/en/ISO_15924), Codes for the representation of names of scripts, defines codes for a number of writing systems (scripts). Scripts come with:
 
-- Code: The ISO 639-2 oriented 4-letter code, e.g. *Latn* for Latin script
-- No: A numerical representation of the code
+- Alpha-4: The ISO 639-2 oriented 4-letter code, e.g. *Latn* for Latin script
+- Numeric: A numerical representation of the code
 - Name: The name of the script
 - Alias: An alias for some scripts
 - Direction: Either `ltor` or `rtol`
@@ -143,7 +143,14 @@ References:
 <tr><th>PHP Class</th><td><code>keeko\core\model\Currency</code></td></tr>
 </table>
 
-ISO-4217
+Currencies are standardized in [ISO 4217](https://www.wikiwand.com/en/ISO_4217). These values are stored along with each currency:
+
+- alpha3: The ISO 4217 code
+- numeric: An ISO 4217 numeric code
+- name: A currency name
+- decimal digits: how much decimal digits a currency has
+- A sub divisor
+- symbol and sub symbol left and right
 
 ## Territories
 
