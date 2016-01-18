@@ -14,6 +14,10 @@ Languages are standardized in [ISO 639](http://www.iso.org/iso/home/standards/la
 - ISO 639-2/T (Terminology): three-letter codes, for the same languages as 639-1.
 - ISO 639-2/B (Bibliographic): three-letter codes, mostly the same as 639-2/T, but with some codes derived from English names rather than native names of languages.
 - ISO 639-3: three-letter codes, the same as 639-2/T for languages, but with distinct codes for each variety of an ISO 639 macrolanguage.
+- Parent macrolanguage (if present)
+- Assigned type and scope (see below)
+- Default Script (if present, see below)
+- 
 
 and have a scope and type assigned.
 
@@ -36,9 +40,32 @@ References:
 
 ### Language Script
 
-### Language Families and Collections
+[ISO 15924](https://www.wikiwand.com/en/ISO_15924), Codes for the representation of names of scripts, defines codes for a number of writing systems (scripts). Scripts come with:
 
-ISO 15924
+- Code: The ISO 639-2 oriented 4-letter code, e.g. *Latn* for Latin script
+- No: A numerical representation of the code
+- Name: The name of the script
+- Alias: An alias for some scripts
+- Direction: Either `ltor` or `rtol`
+
+API:
+
+```php
+// class: keeko\core\model\LanguageScript
+```
+
+### Language Families and Groups
+
+As standardized in [ISO 639-5](https://www.wikiwand.com/en/List_of_ISO_639-5_codes) contains language families and groups.
+
+API:
+
+```php
+//class: keeko\core\model\LanguageFamily
+```
+
+References:
+- [Official list of ISO 639-5 codes](http://www.loc.gov:8081/standards/iso639-5/id.php)
 
 ## Currencies
 
