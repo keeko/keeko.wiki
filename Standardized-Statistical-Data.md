@@ -7,7 +7,7 @@ Keeko comes with a lot of standardized statistical data. That is:
   - [Language Variants](#language-variants)
   - [Language Families and Groups](#language-families-and-groups)
 - [Currencies](#currencis)
-- [Territories](#territories)
+- [Continents](#continents)
 - [Countries](#countries)
 - [Subdivisions](#subdivisions)
 
@@ -152,14 +152,14 @@ Currencies are standardized in [ISO 4217](https://www.wikiwand.com/en/ISO_4217).
 - A sub divisor
 - symbol and sub symbol left and right
 
-## Territories
+## Continents
 
 <table>
 <tr><th>Standard</th><td>UN M.49</td></tr>
-<tr><th>PHP Class</th><td><code>keeko\core\model\Territory</code></td></tr>
+<tr><th>PHP Class</th><td><code>keeko\core\model\Continent</code></td></tr>
 </table>
 
-Territories are a composition of macro geographical (contintental) regions and their respective geographical sub-regions as standardized in the [UN M.49](http://unstats.un.org/unsd/methods/m49/m49.htm) by the United Nations Statistics Division.
+Continents are a composition of macro geographical regions and their respective geographical sub-regions as standardized in [UN M.49](http://unstats.un.org/unsd/methods/m49/m49.htm) by the United Nations Statistics Division.
 
 References & Datasources:
 - [Composition of macro geographical (continental) regions, geographical sub-regions, and selected economic and other groupings ](http://unstats.un.org/unsd/methods/m49/m49regin.htm)
@@ -184,10 +184,12 @@ Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standard
 - Formal Name (in local language): e.g. *Bundesrepublik Deutschland*
 - Short Name: e.g. *Germany*
 - Short Name (in local language): e.g. *Deutschland*
+- Assigned [Continent](#continents)
+- Assigned [Currency](#currencies)
+- [Country Type](#country-type) and a possible Country SubType.
+- Sovereignity, depending on the type.
 - Postal Code Format
 - Postal Code Regex
-- Assigned [Territory](#territories)
-- Assigned [Currency](#currencies)
 - Some countries also have a bounding box, which can be used to locate the country on a map (e.g. Google Maps).
 
 References:
@@ -199,6 +201,11 @@ References:
 Datasources:
 - [GeoNames](http://www.geonames.org/export/)
 - [Open Geocode](http://www.opengeocode.org/download.php)
+- [datahub](https://datahub.io/dataset/iso-3166-1-alpha-2-country-codes/resource/9c3b30dd-f5f3-4bbe-a3cb-d7b2c21d66ce?inner_span=True)
+
+### Country Type
+
+The country type says what kind of country that is. For the majority of countries it is *Independent State*, however some of them are a *Dependency* to some other country, which is their sovereignity. A Sub-Type gives a further specification.
 
 ## Subdivisions
 
@@ -211,8 +218,4 @@ In [ISO-3166-2](https://www.wikiwand.com/en/ISO_3166-2) subdivisions are standar
 
 ### Subdivision Type
 
-<table>
-<tr><th>PHP Class</th><td><code>keeko\core\model\SubdivisionType</code></td></tr>
-</table>
-
-A subdivision type is an administrative role for the respective country. Subdivions are assigned one subdivions type.
+A subdivision type is an administrative role within the respective country. Subdivions are assigned one subdivions type.
