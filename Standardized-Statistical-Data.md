@@ -195,6 +195,7 @@ Country codes are standarized in [ISO 3166](http://www.iso.org/iso/home/standard
 References:
 - [Wikipedia ISO 3166](https://www.wikiwand.com/en/ISO_3166)
 - [Wikipedia ISO 3166-1](https://www.wikiwand.com/en/ISO_3166-1)
+- [Wikipedia Dependent Territories](https://www.wikiwand.com/en/Dependent_territory)
 - [ITU-T E.123](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=5341)
 - [ITU-T E.164](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=10688)
 
