@@ -15,7 +15,7 @@ Keeko comes with a lot of standardized statistical data. That is:
 
 Some notes that help you understand the following data:
 
-- Unless differently stated, names are in english. Examples for different names: *formal_local_name*  or *short_local_name*
+- Unless differently stated, names are in english. Examples for different names: *formal_native_name*  or *short_native_name*
 - Most Model strongly relate to a specified standard (most of the time an ISO standard). This standard is clearly documented below. Most columns relate to that standard (which means they aren't prefix with the related standard).
 
 ## Languages
