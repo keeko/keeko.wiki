@@ -1,9 +1,9 @@
 Keeko comes with a lot of standardized statistical data. That is:
 
 - [Languages](#languages)
-  - [Language Types](#language-types)
-  - [Language Scopes](#language-scopes)
-  - [Language Scripts](#language-scripts)
+  - [Language Types](#language-type)
+  - [Language Scopes](#language-scope)
+  - [Language Scripts](#language-script)
   - [Language Variants](#language-variants)
   - [Language Families and Groups](#language-families-and-groups)
 - [Currencies](#currencis)
