@@ -119,7 +119,7 @@ Datasources:
 - Numeric: A numerical representation of the code
 - Name: The name of the script
 - Alias: An alias for some scripts
-- Direction: Either `ltor` or `rtol`
+- Direction: Either `ltr` or `rtl`
 
 ### Language Variants
 
