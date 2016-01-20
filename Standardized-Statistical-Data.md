@@ -18,6 +18,12 @@ Some notes that help you understand the following data:
 - Unless differently stated, names are in english. Examples for different names: *formal_native_name*  or *short_native_name*
 - Most Model strongly relate to a specified standard (most of the time an ISO standard). This standard is clearly documented below. Most columns relate to that standard (which means they aren't prefix with the related standard).
 
+## Dataset
+
+- The dataset is created from publicy available sources (Most of the time, there is a reference for the datasource given on each entry below)
+- That said, the dataset is *as is*, it's highly likely to be incomplete and inaccurate, yet huge
+- Language to Family mapping: This has been done lately by using wikipedia as datasource, which only lists 358 languages with their families, yet the database contains almost 8000 language entries
+
 ## Languages
 
 <table>
