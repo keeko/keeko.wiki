@@ -22,7 +22,10 @@ Some notes that help you understand the following data:
 
 - The dataset is created from publicy available sources (Most of the time, there is a reference for the datasource given on each entry below)
 - That said, the dataset is *as is*, it's highly likely to be incomplete and inaccurate, yet huge
+
+### Status
 - Language to Family mapping: This has been done lately by using wikipedia as datasource, which only lists 358 languages with their families, yet the database contains almost 8000 language entries
+- Country: Postal Code Format and Regex is incomplete
 
 ## Languages
 
