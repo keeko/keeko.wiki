@@ -40,7 +40,7 @@ Languages are standardized in [ISO 639](http://www.iso.org/iso/home/standards/la
 - ISO 639-2/T (Terminology): three-letter codes, for the same languages as 639-1.
 - ISO 639-2/B (Bibliographic): three-letter codes, mostly the same as 639-2/T, but with some codes derived from English names rather than native names of languages.
 - ISO 639-3: three-letter codes, the same as 639-2/T for languages, but with distinct codes for each variety of an ISO 639 macrolanguage.
-- Parent macrolanguage (if present)
+- Parent macrolanguage or collection (if present)
 - Prefix: A language subtag which is highly required to use along with the language for locales. If a prefix is given this mostly means the language is an extended language (extlang)
 - Assigned type, scope and family (see below)
 - Default Script (if present, see below)
