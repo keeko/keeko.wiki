@@ -229,3 +229,10 @@ In [ISO-3166-2](https://www.wikiwand.com/en/ISO_3166-2) subdivisions are standar
 ### Subdivision Type
 
 A subdivision type is an administrative role within the respective country. Subdivions are assigned one subdivions type.
+
+# Resources
+Some more global resources:
+
+- [OCLA](http://www.language-archives.org)
+- [Ethnologue](https://www.ethnologue.com/)
+- [Glottolog](http://glottolog.org)
