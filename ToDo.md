@@ -1,8 +1,8 @@
-Stuff on the core:
-- Manage frontend assets with composer
-- Using puli for public path management: http://puli.io
+Installation:
+- Use root url for managing server urls with puli
+- Publish installed keeko packages on keeko package server
+- Run `puli publish --install` after installation routine
 
-Create some components first
-- propel-l10n-behavior
-- propel-listener-behavior (make it work with composer)
-
+Extensions:
+- What will extensions look like?
+- Schema? Use Puli? Use JsonSchema validator?
