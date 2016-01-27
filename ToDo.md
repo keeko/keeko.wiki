@@ -6,3 +6,7 @@ Installation:
 Extensions:
 - What will extensions look like?
 - Schema? Use Puli? Use JsonSchema validator?
+
+Localization:
+- Detect localizations
+- Setup PropelL10n dependency chain
