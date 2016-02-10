@@ -10,3 +10,14 @@ Here are the cases, which should be applied on model names:
 | Php Class | StudlyCase |
 | API endpoint | kebap-case |
 | Variable Name | camelCase |
+
+## Package & Namespace
+
+Composer packages are named `<vendor>/<name>`, which also becomes the namespaces of all your classes. Example:
+
+| Location | Name |
+| -------- | ---- |
+| Package | `gossi/trixionary` |
+| Namespace | `gossi\\trixionary` |
+| Module Class | `gossi\\trixionary\\TrixionaryModule` |
+
