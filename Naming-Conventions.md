@@ -18,6 +18,6 @@ Composer packages are named `<vendor>/<name>`, which also becomes the namespaces
 | Location | Name |
 | -------- | ---- |
 | Package | `gossi/trixionary` |
-| Namespace | `gossi\\trixionary` |
-| Module Class | `gossi\\trixionary\\TrixionaryModule` |
+| Namespace | `gossi\trixionary` |
+| Module Class | `gossi\trixionary\TrixionaryModule` |
 
