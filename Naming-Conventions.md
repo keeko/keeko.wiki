@@ -21,3 +21,5 @@ Composer packages are named `<vendor>/<name>`, which also becomes the namespaces
 | Namespace | `gossi\trixionary` |
 | Module Class | `gossi\trixionary\TrixionaryModule` |
 
+Package name can also contain a `keeko-` prefix and `-module` or `-app` suffix; `gossi/keeko-trixionary-module` would be an alternative name to the one above, resulting in the same namespace and class.
+
