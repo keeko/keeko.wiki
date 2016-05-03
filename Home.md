@@ -20,3 +20,4 @@ Welcome to the keeko wiki!
 - [[Modules]]
 - [[Keeko-Website]]
 - [[Asset Management]]
+- [[Ideas]]
