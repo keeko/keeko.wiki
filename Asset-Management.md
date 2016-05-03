@@ -1,1 +1,2 @@
-Look here: https://github.com/francoispluchino/composer-asset-plugin
+- Composer Plugin for Installation: https://github.com/francoispluchino/composer-asset-plugin
+- Puli is used: http://puli.io/
