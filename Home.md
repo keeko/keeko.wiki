@@ -8,7 +8,6 @@ Welcome to the keeko wiki!
 - [[Packages]]
 
 ## Development
-- [[Todo]]
 - [[Tools]]
 - [[Supported Standards]]
   - [[ActivityStreams]]
