@@ -10,7 +10,6 @@
 - [[Standardized Statistical Data]]
 
 ### Development
-- [[Todo]]
 - [[Tools]]
 - [[Supported Standards]]
   - [[ActivityStreams]]
