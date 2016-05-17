@@ -11,6 +11,7 @@ Welcome to the keeko wiki!
 - [[Tools]]
 - [[Supported Standards]]
   - [[ActivityStreams]]
+- [[Naming-Conventions]]
 
 ## Ideas
 - [[Suggested Standards]]
